@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./yoru_gif.mp4" width="100%" alt="Red-eyed anime girl GIF" />
+  <img src="./yoru.gif" width="100%" alt="Red-eyed anime girl GIF" />
 </p>
 
 <p align="center">
