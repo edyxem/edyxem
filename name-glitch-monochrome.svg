@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="420" height="96" viewBox="0 0 420 96"
+     role="img" aria-label="ed / edyxem">
+  <defs>
+    <clipPath id="glitch-top">
+      <rect x="0" y="33" width="420" height="10"/>
+    </clipPath>
+    <clipPath id="glitch-bottom">
+      <rect x="0" y="50" width="420" height="9"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main white lettering -->
+  <text x="210" y="62"
+        text-anchor="middle"
+        font-family="'Fira Code','SF Mono',Consolas,Menlo,monospace"
+        font-size="44" font-weight="700"
+        fill="#FFFFFF">
+    ed / edyxem
+    <animate attributeName="opacity"
+             values="1;1;0.72;1;1;0.88;1"
+             keyTimes="0;0.18;0.19;0.20;0.56;0.57;1"
+             dur="7s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Dark grayscale glitch layer -->
+  <text x="210" y="62"
+        text-anchor="middle"
+        font-family="'Fira Code','SF Mono',Consolas,Menlo,monospace"
+        font-size="44" font-weight="700"
+        fill="#555555" opacity="0">
+    ed / edyxem
+    <animate attributeName="opacity"
+             values="0;0;0.9;0;0;0.9;0;0"
+             keyTimes="0;0.185;0.19;0.20;0.555;0.56;0.62;1"
+             dur="7s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+                      values="0 0;-7 0;0 0;0 0;6 0;0 0;-4 0;0 0"
+                      keyTimes="0;0.185;0.19;0.20;0.555;0.56;0.62;1"
+                      dur="7s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Bright grayscale glitch slices -->
+  <g clip-path="url(#glitch-top)">
+    <text x="210" y="62"
+          text-anchor="middle"
+          font-family="'Fira Code','SF Mono',Consolas,Menlo,monospace"
+          font-size="44" font-weight="700"
+          fill="#D9D9D9" opacity="0">
+      ed / edyxem
+      <animate attributeName="opacity"
+               values="0;0;1;0;0;1;0;0"
+               keyTimes="0;0.185;0.19;0.20;0.555;0.56;0.62;1"
+               dur="7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate"
+                        values="0 0;-10 0;0 0;0 0;9 0;0 0;-8 0;0 0"
+                        keyTimes="0;0.185;0.19;0.20;0.555;0.56;0.62;1"
+                        dur="7s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <g clip-path="url(#glitch-bottom)">
+    <text x="210" y="62"
+          text-anchor="middle"
+          font-family="'Fira Code','SF Mono',Consolas,Menlo,monospace"
+          font-size="44" font-weight="700"
+          fill="#888888" opacity="0">
+      ed / edyxem
+      <animate attributeName="opacity"
+               values="0;0;1;0;0;1;0;0"
+               keyTimes="0;0.185;0.19;0.20;0.555;0.56;0.62;1"
+               dur="7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate"
+                        values="0 0;8 0;0 0;0 0;-9 0;0 0;7 0;0 0"
+                        keyTimes="0;0.185;0.19;0.20;0.555;0.56;0.62;1"
+                        dur="7s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
