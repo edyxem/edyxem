@@ -36,19 +36,19 @@ I don't just want to make things work. I want to understand *why* they work.
 <h2>tech_stack</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python" />
-  <img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=FFFFFF" alt="C" />
-  <img src="https://img.shields.io/badge/Django-111111?style=flat-square&logo=django&logoColor=FFFFFF" alt="Django" />
-  <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFFFFF" alt="React" />
-  <img src="https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=FFFFFF" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Electron-111111?style=flat-square&logo=electron&logoColor=FFFFFF" alt="Electron" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
-  <img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python" height="28" />
+  <img src="https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=FFFFFF" alt="C" height="28" />
+  <img src="https://img.shields.io/badge/Django-111111?style=flat-square&logo=django&logoColor=FFFFFF" alt="Django" height="28" />
+  <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFFFFF" alt="React" height="28" />
+  <img src="https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=FFFFFF" alt="Flutter" height="28" />
+  <img src="https://img.shields.io/badge/Electron-111111?style=flat-square&logo=electron&logoColor=FFFFFF" alt="Electron" height="28" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript" height="28" />
+  <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" height="28" />
+  <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" height="28" />
+  <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git" height="28" />
+  <img src="https://img.shields.io/badge/VS_Code-111111?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" height="28" />
+  <img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL" height="28" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" height="28" />
 </p>
 
 <h2>things_i_build</h2>
