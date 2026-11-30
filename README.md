@@ -102,6 +102,22 @@ Read the docs. Experiment. Break things. Debug. Learn. Repeat.
 </p>
 
 <h2>connect()</h2>
+<p align="center">
+  <samp>
+    Enjoy my projects? Consider supporting their development.
+    Every contribution helps me keep building free and open-source software.
+  </samp>
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/edyxem">
+    <img
+      src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-000000?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=000000"
+      height="45"
+      alt="Support me on Ko-fi"
+    />
+  </a>
+</p>
 
 <p align="center">
   <a href="mailto:emmanueltossou75@gmail.com">Email</a> •
