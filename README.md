@@ -126,10 +126,6 @@ Read the docs. Experiment. Break things. Debug. Learn. Repeat.
 </p>
 
 <p align="center">
-  <samp>print("I just wanna play video games and sleep. Unfortunately, I chose CS.")</samp>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=1500&color=AAAAAA&center=true&vCenter=true&width=380&repeat=true&lines=%24+sudo+sleep;sudo%3A+permission+denied;%24+_" alt="sudo sleep" />
 </p>
 
